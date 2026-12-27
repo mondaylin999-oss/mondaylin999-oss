@@ -40,6 +40,11 @@ A few projects I've worked on — a mix of solo development and teamwork.
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p>A real-time matchmaking platform for Mobile Legends players, supporting 1v1 and team-based matches.</p>
+      <p><sub>Solo project · Full-stack development</sub></p>
+      <p><img src="https://img.shields.io/badge/FastAPI-0B3D2E?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-0B3D2E?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/React-0B3D2E?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-0B3D2E?style=flat-square&logo=typescript&logoColor=white"></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://chainsa.vercel.app">ChainSa — Myanmar EarthLens</a></h3>
       <p>A team project using NASA Earth observation data to help explore rainfall, temperature, and soil-moisture conditions across Myanmar.</p>
       <p><sub>Team project · NASA Space Apps Challenge Yangon 2026</sub></p>
@@ -62,13 +67,13 @@ A few projects I've worked on — a mix of solo development and teamwork.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>BiteN-Go</h3>
+      <h3><a href="https://github.com/mondaylin999-oss/BiteN-Go">BiteN-Go</a></h3>
       <p>A canteen management system with a web interface, backend API, PostgreSQL database, and a C++ business-logic component.</p>
       <p><sub>Solo project · Full-stack development</sub></p>
       <p><img src="https://img.shields.io/badge/React-0B3D2E?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/Node.js-0B3D2E?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/C++-0B3D2E?style=flat-square&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-0B3D2E?style=flat-square&logo=postgresql&logoColor=white"></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Myet Si</h3>
+      <h3><a href="https://github.com/feb-dylan/myetsi">Myet Si</a></h3>
       <p>An educational project focused on making learning more accessible. I contributed through user testing and presentation.</p>
       <p><sub>Team project · UIT Innovative Hackathon</sub></p>
       <p><img src="https://img.shields.io/badge/Accessibility-0B3D2E?style=flat-square"> <img src="https://img.shields.io/badge/Education%20Technology-0B3D2E?style=flat-square"></p>
