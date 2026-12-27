@@ -7,6 +7,7 @@
 <p>
   <a href="https://www.linkedin.com/in/monday-lin-paing-kee-674689397/"><img src="https://img.shields.io/badge/LinkedIn-0B3D2E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/mondaylin999-oss"><img src="https://img.shields.io/badge/GitHub-0B3D2E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://devpost.com/mondaylin999"><img src="https://img.shields.io/badge/Devpost-0B3D2E?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"></a>
   <a href="mailto:mondaylin999@gmail.com"><img src="https://img.shields.io/badge/Email-0B3D2E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -116,6 +117,8 @@ Tools and technologies I've used in coursework and personal projects:
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,vercel,vscode&theme=dark" alt="Git, GitHub, Docker, GitHub Actions, Vercel and VS Code">
+  <br>
+  <img src="https://img.shields.io/badge/Mobbin-0B3D2E?style=flat-square" alt="Mobbin">
 </p>
 
 ## Currently Learning
@@ -146,6 +149,7 @@ Tools and technologies I've used in coursework and personal projects:
 I'm always happy to connect with fellow developers, students, mentors, and people building interesting things.
 
 <a href="https://www.linkedin.com/in/monday-lin-paing-kee-674689397/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0B3D2E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+<a href="https://devpost.com/mondaylin999"><img src="https://img.shields.io/badge/Devpost-0B3D2E?style=for-the-badge&logo=devpost&logoColor=white" alt="Visit my Devpost"></a>
 <a href="mailto:mondaylin999@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-0B3D2E?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"></a>
 
 <br><br>
